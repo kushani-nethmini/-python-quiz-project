@@ -35,14 +35,23 @@ if answer3.strip() == "8":
 else:
     print("Wrong! Correct answer is 8")
 
-print(f"\n{name}, your final score is {score}/3")
+answer4 = input("\n4. Which planet is known as the Red Planet? ")
+if answer4.strip().lower() == "mars":
+    print("Correct!")
+    score += 1
+else:
+    print("Wrong! Correct answer is Mars")
 
-if score == 3:
+print(f"\n{name}, your final score is {score}/")
+
+if score == 4:
     print("Excellent! You got all correct!")
-elif score == 2:
+elif score == 3:
     print("Good job!")
-elif score == 1:
+elif score == 2:
     print("Not bad, keep practicing!")
+elif score == 1:
+    print("Keep Practicing")
 else:
     print("Better luck next time!")
 
